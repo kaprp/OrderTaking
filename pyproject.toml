@@ -1,0 +1,14 @@
+[project]
+name = "ordertaking"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiogram>=3.29.0",
+    "asyncio>=4.0.0",
+    "cryptography>=49.0.0",
+    "psycopg>=3.3.4",
+    "redis>=8.0.1",
+    "sqlalchemy>=2.0.51",
+]
